@@ -1,3 +1,8 @@
+-- prc registrar entrada/ controle de entrada de produtos em estoque 
+
+
+
+
 create or replace PROCEDURE PRC_REGISTRAR_ENTRADA (
     P_ID_PRODUTO IN TB_PRODUTOS.ID_PRODUTO%TYPE,
     P_QUANTIDADE IN NUMBER
