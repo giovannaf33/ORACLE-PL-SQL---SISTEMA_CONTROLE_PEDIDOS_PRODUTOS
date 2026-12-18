@@ -1,3 +1,6 @@
+-- prc registrar saida/ controlar saida dos produtos em estoque 
+
+
 create or replace PROCEDURE PRC_REGISTRAR_SAIDA (
     P_ID_PRODUTO IN TB_PRODUTOS.ID_PRODUTO%TYPE,
     P_QUANTIDADE IN NUMBER
